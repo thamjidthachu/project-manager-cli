@@ -7,7 +7,7 @@ with open("README.md", "r", encoding="utf-8") as fh:
 
 setup(
     name="project-manager-cli",
-    version="0.1.0",
+    version="0.1.1",
     author="AQARY INTERNATIONAL GROUP",
     author_email="thamjid@aqaryint.com",
     description="A CLI tool for managing projects and apps",

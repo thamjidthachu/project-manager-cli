@@ -113,6 +113,29 @@ Install development dependencies:
 pip install -e ".[dev]"
 ```
 
+### Publishing to PyPI
+
+1. **Build the package**:
+   ```bash
+   python -m build
+   ```
+
+2. **Upload securely** (recommended method):
+   ```bash
+   # For testing
+   python -m twine upload --repository testpypi dist/* --username __token__
+   
+   # For production
+   python -m twine upload dist/* --username __token__
+   ```
+   
+   When prompted, enter your PyPI API token (not stored in git for security).
+
+3. **Or use the helper script**:
+   ```bash
+   ./upload_to_pypi.sh
+   ```
+
 ## Requirements
 
 - Python 3.7 or higher

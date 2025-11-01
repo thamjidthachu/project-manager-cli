@@ -1,0 +1,17 @@
+# PyPI Configuration Template
+# Copy this to ~/.pypirc and add your actual tokens
+
+[distutils]
+index-servers =
+    pypi
+    testpypi
+
+[testpypi]
+repository = https://test.pypi.org/legacy/
+username = __token__
+password = YOUR_TESTPYPI_TOKEN_HERE
+
+[pypi]
+repository = https://upload.pypi.org/legacy/
+username = __token__
+password = YOUR_PYPI_TOKEN_HERE
