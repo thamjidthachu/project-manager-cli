@@ -7,7 +7,7 @@ A command-line tool for managing projects and apps with Django-like structure.
 ### Method 1: Install from GitHub (Recommended)
 
 ```bash
-pip install git+https://github.com/Aqary-Org/cli.git
+pip install git+https://github.com/thamjidthachu/project-manager-cli.git
 ```
 
 ### Method 2: Install from PyPI (Coming Soon)
@@ -78,7 +78,7 @@ project-mgr createapp myapp --path some/path
 
 ```bash
 # Install the CLI tool
-pip install git+https://github.com/Aqary-Org/cli.git
+pip install git+https://github.com/thamjidthachu/project-manager-cli.git
 
 # Create a new project called "myblog"
 project-mgr startproject myblog
@@ -102,7 +102,7 @@ project-mgr
 For development, clone and install in editable mode:
 
 ```bash
-git clone https://github.com/Aqary-Org/cli.git
+git clone https://github.com/thamjidthachu/project-manager-cli.git
 cd cli
 pip install -e .
 ```
@@ -112,6 +112,29 @@ Install development dependencies:
 ```bash
 pip install -e ".[dev]"
 ```
+
+### Publishing to PyPI
+
+1. **Build the package**:
+   ```bash
+   python -m build
+   ```
+
+2. **Upload securely** (recommended method):
+   ```bash
+   # For testing
+   python -m twine upload --repository testpypi dist/* --username __token__
+   
+   # For production
+   python -m twine upload dist/* --username __token__
+   ```
+   
+   When prompted, enter your PyPI API token (not stored in git for security).
+
+3. **Or use the helper script**:
+   ```bash
+   ./upload_to_pypi.sh
+   ```
 
 ## Requirements
 
@@ -132,4 +155,4 @@ MIT License - see LICENSE.txt for details.
 
 ## Support
 
-If you encounter any issues or have questions, please open an issue on the [GitHub repository](https://github.com/Aqary-Org/cli/issues).
+If you encounter any issues or have questions, please open an issue on the [GitHub repository](https://github.com/thamjidthachu/project-manager-cli/issues).

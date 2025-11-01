@@ -7,13 +7,13 @@ with open("README.md", "r", encoding="utf-8") as fh:
 
 setup(
     name="project-manager-cli",
-    version="0.1.0",
-    author="AQARY INTERNATIONAL GROUP",
-    author_email="thamjid@aqaryint.com",
+    version="0.1.1",
+    author="Thamjid Mannarayil",
+    author_email="thachuthamjid@gmail.com",
     description="A CLI tool for managing projects and apps",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/Aqary-Org/cli",
+    url="https://github.com/thamjidthachu/project-manager-cli",
     packages=find_packages(),
     classifiers=[
         "Development Status :: 3 - Alpha",

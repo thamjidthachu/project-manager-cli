@@ -4,13 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "project-manager-cli"
-version = "0.1.0"
+version = "0.1.1"
 description = "A CLI tool for managing projects and apps"
 readme = "README.md"
 requires-python = ">=3.7"
 license = {text = "MIT"}
 authors = [
-    {name = "AQARY INTERNATIONAL GROUP", email = "thamjid@aqaryint.com"},
+    {name = "Thamjid Mannarayil", email = "thachuthamjid@gmail.com"},
 ]
 classifiers = [
     "Development Status :: 3 - Alpha",
@@ -37,8 +37,8 @@ dev = [
 project-mgr = "project_manager_cli.main:main"
 
 [project.urls]
-Homepage = "https://github.com/Aqary-Org/cli"
-"Bug Tracker" = "https://github.com/Aqary-Org/cli/issues"
+Homepage = "https://github.com/thamjidthachu/project-manager-cli"
+"Bug Tracker" = "https://github.com/thamjidthachu/project-manager-cli/issues"
 
 [tool.setuptools.packages.find]
 where = ["."]

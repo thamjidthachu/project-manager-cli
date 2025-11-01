@@ -1,2 +1,9 @@
 .venv/
 
+# Security - Never commit tokens or credentials
+.pypirc
+*.key
+*.pem
+.env
+.env.local
+config/secrets.json
